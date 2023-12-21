@@ -1,0 +1,5 @@
+
+While it seems like maybe three hidden layer-networks are better, they do not contain 
+qualitatively the same behaviour. For three hidden layers, the produced extensions are 
+shaky and shimmer, while six hidden layer-networks are much smoother. A choice was made
+in the exploration phase to stick to deeper networks to have more stable extension operators.
