@@ -111,6 +111,9 @@ def main():
     mask_net.eval()
     mask_net.to("cpu")
 
+    state_dict_dir = pathlib.Path("parameter_study/data/state_dicts")
+    torch.save(mask_net.state_dict(), state_dict_dir / f"mask_basic_seed_{seed}.pt")
+
     xdmf_dir = "fenics_output/inspect_runs"
     xdmf_name = f"mask_basic_seed_{seed}"
     from tools.saving import save_extensions_to_xdmf
